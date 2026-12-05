@@ -2225,7 +2225,8 @@ bottom: 10%;}}
   color: var(--site-subtitle-color);
   margin-top: 0.25rem;
   word-spacing: 1px;
-  height: 3rem;
+  height: auto;
+  overflow-wrap: break-word;
   -webkit-user-select: none;
   -moz-user-select: none;
   -ms-user-select: none;
