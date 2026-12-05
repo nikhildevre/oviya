@@ -12,6 +12,7 @@
 
 Developed by **[Nikhil Devre](https://www.nikhildevre.com)** under **[Apur Group](https://www.apurgroup.com)** as a clean, production-ready publishing platform.
 
+<br><br>
 ---
 <!-- 
 **[Live Demo](#) · [Download](#) · [Documentation](#)**
@@ -70,6 +71,7 @@ Syntax-highlighted code blocks make programming tutorials and documentation easy
 > **Tip:** Replace the screenshot paths above with the actual screenshots you add to the repository.
 -->
 
+<br><br>
 ---
 ## 🛠️ Technical Architecture & Stack
 
@@ -78,6 +80,7 @@ This theme is built following modern WordPress development standards:
 * **Asset Management:** Clean separation of concerns with styles managed in `assets/css/oviya.css` and enqueued properly via `functions.php`.
 * **Accessibility & SEO:** Semantic HTML5 markup, translation-ready structure, and custom logo/menu support.
 
+<br><br>
 ---
 
 ## 📦 Installation
@@ -103,6 +106,7 @@ wp-content/themes/oviya
 ```
 Then activate Oviya from the WordPress dashboard.
 
+<br><br>
 ---
 
 ## 💻 Code Syntax Highlighting
@@ -121,6 +125,42 @@ const greeting = "Hello, World!";
 console.log(greeting);
 </code></pre>
 ```
+
+<br><br>
+---
+## <img src="assets/images/mathjax_icon.svg" width="32" height="32" alt="MathJax icon"> MathJax to display mathematical equations and formulas
+
+In your code block, if you want to write the expression $$E = mc^2$$
+
+write the following HTML:
+
+```html
+<pre><code>
+  \(E = mc^2\).
+</code></pre>
+```
+
+MathJax will render the expression as a properly formatted mathematical equation.
+
+---
+
+Another example:
+
+LaTeX input:
+
+```html
+<pre><code>
+\frac{-b \pm \sqrt{b^2-4ac}}{2a}
+</code></pre>
+```
+
+Rendered output:
+$$
+x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}
+$$
+
+
+<br><br>
 ---
 
 ## 🛠️ Development
@@ -134,6 +174,7 @@ The theme follows a conventional WordPress PHP template structure with assets se
 
 See [CONTRIBUTING.md](https://github.com/nikhildevre/oviya/blob/main/CONTRIBUTING.md) for development and contribution guidelines.
 
+<br><br>
 ---
 ## 🤝 Contributing
 
@@ -151,6 +192,7 @@ You can help by:
 
 Please read [CONTRIBUTING.md](https://github.com/nikhildevre/oviya/blob/main/CONTRIBUTING.md) before submitting a contribution.
 
+<br><br>
 ---
 
 ## 💬 Feedback
@@ -162,12 +204,14 @@ I'd love to hear what you're building.
 - **Have an idea?** Start a discussion
 - **Built something with Oviya?** Share it with the community.
 
+<br><br>
 ---
 
 ## 🙏 Acknowledgments
 
 * Inspired by and design concepts adapted from the [Chirpy Jekyll Theme](https://github.com/cotes2020/jekyll-theme-chirpy).
 
+<br><br>
 ---
 
 ## 📄 License

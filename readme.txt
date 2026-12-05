@@ -3,7 +3,7 @@ Contributors: Nikhil Devre
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: MIT License
 License URI: https://github.com/nikhildevre/oviya/blob/main/LICENSE
 Tags: blog, two-columns, right-sidebar, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
@@ -32,6 +32,11 @@ Designed with simplicity and usability at its core, Oviya provides a refined fou
 3. Click **Install Now** and then **Activate**.
 
 == Changelog ==
+
+= 1.1.3 =
+* Improved subtitle height and text wrapping to prevent overflow.
+* Added a centered application logo at the top of the README.
+* Updated the README.md documentation with instructions for using MathJax to display mathematical equations in posts and pages.
 
 = 1.1.2 =
 * Added unminified vendor libraries and styles including Bootstrap, GLightbox, MathJax and Mermaid
