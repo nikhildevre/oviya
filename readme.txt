@@ -3,7 +3,7 @@ Contributors: Nikhil Devre
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.4
+Stable tag: 1.1.5
 License: MIT License
 License URI: https://github.com/nikhildevre/oviya/blob/main/LICENSE
 Tags: blog, two-columns, right-sidebar, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
@@ -32,6 +32,8 @@ Designed with simplicity and usability at its core, Oviya provides a refined fou
 3. Click **Install Now** and then **Activate**.
 
 == Changelog ==
+= 1.1.5 =
+* Updated Description to include inspiration from Chirpy Jekyll theme.
 
 = 1.1.4 =
 * Improved handling of long post and page titles to prevent horizontal overflow.
